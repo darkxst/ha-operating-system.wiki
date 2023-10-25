@@ -9,11 +9,11 @@ Flash images to SD Card using Balena Etcher
 Permanently short contacts on internal MaskROM button to always boot from SD Card
 
 ## Debug Console
-Power your ihost from a USB port on your PC and you get a debug console on iHost host.
-`/dev/ttyACM0` on linux, `COMx` on windows.
+Power your ihost from a USB port on your PC and you get a debug console on iHost host.  
+`/dev/ttyACM0` on Linux, `COMx` on Windows.
 
 ## USB Updates
-Copy the `haos*.raucb` file to USB thumbdrive, name the drive `CONFIG`
-From debug console or ssh host shell, run:
-`systemctl start hassos-config`
+Copy the `haos*.raucb` file to USB thumbdrive, name the drive `CONFIG`  
+From debug console or ssh host shell, run:  
+`systemctl start hassos-config`  
 System will reboot and upgrade.
