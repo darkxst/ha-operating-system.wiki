@@ -1,7 +1,7 @@
 This is an unofficial port of Home Assistant Operating System (HAOS) to run on Sonoff iHost
 
-`boot.img.xz` Installer image that will flash HAOS to eMMC
-`haos_ihost_11.1.img.xz` Full system image you can run from SD Card
+`boot.img.xz` - Installer image that will flash HAOS to eMMC  
+`haos_ihost_11.1.img.xz` - Full system image you can run from SD Card
 
 Flash images to SD Card using Balena Etcher
 
