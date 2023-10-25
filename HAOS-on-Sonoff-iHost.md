@@ -19,5 +19,5 @@ From debug console or ssh host shell, run:
 System will reboot and upgrade.
 
 ## Datadisk
-iHost only has 8GB internal eMMC flash, after initial install you will want to use `Move data disk` feature, to move data to SD Card or USB drive under:  
+iHost only has 8GB internal eMMC flash, after initial install you will want to use `Move data disk` feature, to move data to SD card or USB drive under:  
 `Settings -> System -> Storage`
