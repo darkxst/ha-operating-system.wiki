@@ -21,3 +21,11 @@ System will reboot and upgrade.
 ## Datadisk
 iHost only has 8GB internal eMMC flash, after initial install you will want to use `Move data disk` feature, to move data to SD card or USB drive under:  
 `Settings -> System -> Storage`
+
+## Zigbee
+On-board EFR32MG21 EZSP Zigbee radio  
+Port: /dev/ttyS4  
+Baud: 115200  
+Flow Control: software
+
+ZHA may require updating firmware first. Use `Silabs Flasher` addon with custom url
