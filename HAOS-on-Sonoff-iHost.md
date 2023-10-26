@@ -29,4 +29,8 @@ Port: /dev/ttyS4
 Baud: 115200  
 Flow Control: software
 
-ZHA may require updating firmware first. Use `Silabs Flasher` addon with custom url
+ZHA may require updating firmware first. Use `Silabs Flasher` addon with custom url. Disable ZHA while flashing.
+
+[EZSP firmware 6.10.3](https://github.com/xsp1989/zigbeeFirmware/raw/master/firmware/Zigbee3.0_Dongle-NoSigned/EZSP/ncp-uart-sw_6.10.7.0_115200.gbl)
+  
+[EZSP firmware 7.3.2](https://github.com/darkxst/silabs-firmware-builder/raw/main/firmware_builds/zbdonglee/ncp-uart-hw-v7.3.2.0-zbdonglee-115200.gbl)
