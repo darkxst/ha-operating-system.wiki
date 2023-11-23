@@ -1,6 +1,6 @@
 To get started, you may need to upgrade the Zigbee firmware. ZHA may not work with the factory installed firmware.
 
-### Updating the Zigbee Firmware:
+## Updating the Zigbee Firmware:
 **First, make sure your ZHA is disabled, before proceeding**
 
 1. Open the Home Assistant web page;
@@ -21,7 +21,7 @@ To get started, you may need to upgrade the Zigbee firmware. ZHA may not work wi
 
 ![284386250-1b64591c-3f09-4cac-8918-5a3683c23554](https://github.com/darkxst/ha-operating-system/assets/993482/ae6acb2d-a552-4e72-b270-14cad66fd9d9)
 
-# ZHA Configuration:
+## ZHA Configuration:
 1. Open the Home Assistant web page;
 2. Go to `Settings `-> `Devices and Services`;
 3. Click in `+ ADD INTEGRATION` an `Zigbee Home Automation`
