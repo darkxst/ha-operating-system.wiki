@@ -40,7 +40,7 @@ More info related to this can be found here (_Home Assistant Yellow tutorial_):
 * [Linux and MacOS](https://yellow.home-assistant.io/guides/use-serial-console-linux-macos/)
 
 ## Indicator support
-To use the RGB indicator of the buttons you need to install the custom integration.
+To use the RGB indicator and the buttons you need to install the custom integration.
 https://github.com/darkxst/ihost_indicator
 
 ## USB Updates
