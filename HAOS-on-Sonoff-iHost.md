@@ -30,6 +30,10 @@ Then, boot the device with the SD card with the `haos_ihost-11.1.img.xz` image f
 
 To install HAOS onto the eMMC, use the `boot.img.xz` file flashed to an SD card. To use this image you need to only short the contacts at startup for a few seconds. Then the boot will flash the image from the SD card to the internal memory permanently. This takes about 5mins and the LED will go blue when complete!
 
+## Indicator
+To use the RGB indicator and buttons you will need to install the custom integration:
+https://github.com/darkxst/ihost_indicator
+
 ## Debug Console
 You can use the debug console after the HAOS is running.
 Power your ihost from a USB port on your PC and you get a debug console on iHost host.
