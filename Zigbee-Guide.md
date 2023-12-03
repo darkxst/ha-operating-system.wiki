@@ -30,3 +30,12 @@ To get started, you may need to upgrade the Zigbee firmware. ZHA may not work wi
 *  Device port: `/dev/ttyS4`
 *  Baudrate : `115200`
 *  Hardware flow control: `OFF` (software)
+
+## Zigbe2MQTT Configuration:
+Once you have install Mosquitto and Zigbee2MQTT Addons:
+1. Navigate to Zigbee2MQTT configuration page
+2. Add the following under `Serial:` settings
+```
+port: /dev/ttyS4
+adapter: ezsp
+```
