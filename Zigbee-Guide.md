@@ -26,7 +26,8 @@ To get started, you may need to upgrade the Zigbee firmware. ZHA may not work wi
 2. Go to `Settings `-> `Devices and Services`;
 3. Click in `+ ADD INTEGRATION` an `Zigbee Home Automation`
 4. Configure:
-*  On-board EFR32MG21 EZSP Zigbee radio
+On-board EFR32MG21 Zigbee radio
+*  Radio Type: EZSP
 *  Device port: `/dev/ttyS4`
 *  Baudrate : `115200`
 *  Hardware flow control: `OFF` (software)
