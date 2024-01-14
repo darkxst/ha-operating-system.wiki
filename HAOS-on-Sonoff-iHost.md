@@ -44,10 +44,19 @@ To use the RGB indicator and the buttons you need to install the custom integrat
 https://github.com/darkxst/ihost_indicator
 
 ## USB Updates
-Copy the `haos*.raucb` file to USB thumbdrive, name the drive `CONFIG`  
-From debug console or ssh host shell, run:  
-`systemctl start hassos-config`  
+Copy the `haos*.raucb` file to USB thumbdrive, name the drive `CONFIG`
+From a terminal or ssh shell, run:
+
+`ha os import`  
+or from a debug console:  
+`systemctl start hassos-config`
+   
 System will reboot and upgrade.
+
+To get logs if it fails, you need debug console or ssh host shell, run:  
+`journalctl | grep rauc`
+
+
 
 ## Datadisk
 iHost only has 8GB internal eMMC flash, after initial install you will want to use `Move data disk` feature, to move data to SD card or USB drive under:  
