@@ -44,7 +44,7 @@ To use the RGB indicator and the buttons you need to install the custom integrat
 https://github.com/darkxst/ihost_indicator
 
 ## USB Updates
-Copy the `haos*.raucb` file to USB thumbdrive, name the drive `CONFIG`
+Copy the `haos*.raucb` file to USB thumbdrive, name the drive `CONFIG`. If you are using EXT4 formatted drive make sure the update file is owned by `root`.  
 From a terminal or ssh shell, run:
 
 `ha os import`  
